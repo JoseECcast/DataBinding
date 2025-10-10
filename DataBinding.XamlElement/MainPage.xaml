@@ -10,15 +10,13 @@
         <Label
             Text="Escriba un texto: "/>
         <Entry
-            x:Name="UserInputEntry"
-            TextChanged="UserInputEntry_TextChanged"/>
+            x:Name="UserInputEntry"/>
         <Label
             Text="El usuario escribió: "/>
         <Label
-            Text="Aquí va a aparecer lo que escribió el usuario"
+            Text="{Binding Source={x:Reference UserInputEntry}, Path=Text}"
             HorizontalOptions="Center"
-            FontAttributes="Italic"
-            x:Name="UserInputLabel"/>
+            FontAttributes="Italic"/>
     </VerticalStackLayout>
     
 
