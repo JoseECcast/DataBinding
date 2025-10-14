@@ -1,14 +1,18 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace DataBindig.DataObject.Models
 {
-    public class Contador
+    public class Contador : INotifyPropertyChanged
     {
         private int _conteo;
+
+        public event PropertyChangedEventHandler? PropertyChanged;
+
         public int Conteo
         {
             get => _conteo;
@@ -17,6 +21,7 @@ namespace DataBindig.DataObject.Models
                 if (_conteo != value)
                 {
                     _conteo = value;
+                    OnPropertyChanged("Conteo");
                 }
             }
         }
@@ -33,6 +38,11 @@ namespace DataBindig.DataObject.Models
         public void Reiniciar()
         {
             Conteo = 0;
+        }
+
+        private void OnPropertyChanged(string propertyName)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
         }
     }
 }

@@ -5,7 +5,9 @@ VisualStudioVersion = 17.11.35312.102
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DataBinding.XamlElement", "DataBinding.XamlElement\DataBinding.XamlElement.csproj", "{B671373D-07F0-4923-9143-7307AB18ACFE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBindig.DataObject", "DataBindig.DataObject\DataBindig.DataObject.csproj", "{F3F58779-4052-4348-9218-0F34CA0D4C59}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DataBindig.DataObject", "DataBindig.DataObject\DataBindig.DataObject.csproj", "{F3F58779-4052-4348-9218-0F34CA0D4C59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBinding.Coleccion", "DataBinding.Coleccion\DataBinding.Coleccion.csproj", "{A2D60A51-46B2-4FA8-9BA2-371E57B68D2C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -25,6 +27,12 @@ Global
 		{F3F58779-4052-4348-9218-0F34CA0D4C59}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F3F58779-4052-4348-9218-0F34CA0D4C59}.Release|Any CPU.Build.0 = Release|Any CPU
 		{F3F58779-4052-4348-9218-0F34CA0D4C59}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{A2D60A51-46B2-4FA8-9BA2-371E57B68D2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2D60A51-46B2-4FA8-9BA2-371E57B68D2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2D60A51-46B2-4FA8-9BA2-371E57B68D2C}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A2D60A51-46B2-4FA8-9BA2-371E57B68D2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2D60A51-46B2-4FA8-9BA2-371E57B68D2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2D60A51-46B2-4FA8-9BA2-371E57B68D2C}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
